@@ -1,0 +1,9 @@
+#terraform files to ignore
+
+*.tfstate
+*.tfstate.backup
+*.tfplan
+.terraform/
+.crash
+.terraform.lock.hcl
+
